@@ -48,6 +48,30 @@
     "fenix_2": {
       "inputs": {
         "nixpkgs": [
+<<<<<<< HEAD
+=======
+          "nixpkgs"
+        ],
+        "rust-analyzer-src": "rust-analyzer-src_2"
+      },
+      "locked": {
+        "lastModified": 1761633962,
+        "narHash": "sha256-QTA706q3zDi9yN7bwsOnj2cQj8FVi9x147A/2lR495U=",
+        "owner": "nix-community",
+        "repo": "fenix",
+        "rev": "abecdc70faee6ef5abf8b250795042a0cbe7070f",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-community",
+        "repo": "fenix",
+        "type": "github"
+      }
+    },
+    "fenix_3": {
+      "inputs": {
+        "nixpkgs": [
+>>>>>>> af5178c (Fixes for latest nix)
           "modeling-app",
           "naersk",
           "nixpkgs"
@@ -112,11 +136,19 @@
         ]
       },
       "locked": {
+<<<<<<< HEAD
         "lastModified": 1766949189,
         "narHash": "sha256-t4lRzHDaAvSNIPcZO4NrjnfeYv+Yvr2BUWkUnoCbuzs=",
         "owner": "nix-community",
         "repo": "home-manager",
         "rev": "398bc87bc89fc05a3c3731884b16e819c52e2b00",
+=======
+        "lastModified": 1761666354,
+        "narHash": "sha256-fHr+tIYBJccNF8QWqgowfRmEAtAMSt1deZIRNKL8A7c=",
+        "owner": "nix-community",
+        "repo": "home-manager",
+        "rev": "ca2ab1d877a24d5a437dad62f56b8b2c02e964e9",
+>>>>>>> af5178c (Fixes for latest nix)
         "type": "github"
       },
       "original": {
@@ -134,11 +166,19 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
+<<<<<<< HEAD
         "lastModified": 1766936632,
         "narHash": "sha256-oXQRMsVjWibx2V5lpECFqb2xalVpDm/CUaYhU9Lsrww=",
         "owner": "kittycad",
         "repo": "modeling-app",
         "rev": "20816714b2535a953bc51ee05eba8d25a020d3fc",
+=======
+        "lastModified": 1761683124,
+        "narHash": "sha256-6eOWC5rjjmgua0EhW6aI6BlN3ryrcMYamSw5tZGXhLA=",
+        "owner": "kittycad",
+        "repo": "modeling-app",
+        "rev": "30d126ebc5a90d2991c9d27c14b3c45d08bbf85c",
+>>>>>>> af5178c (Fixes for latest nix)
         "type": "github"
       },
       "original": {
@@ -175,11 +215,19 @@
         ]
       },
       "locked": {
+<<<<<<< HEAD
         "lastModified": 1766880341,
         "narHash": "sha256-yYh/TNwR9GsJUT8d73nsK39lZ/j240jDwNr6807lx60=",
         "owner": "nix-community",
         "repo": "neovim-nightly-overlay",
         "rev": "7e6bb31ced1de2c6360122173f63c44113223622",
+=======
+        "lastModified": 1761609904,
+        "narHash": "sha256-PmomNFNVrJ7EVpTUnPpqDrOIIjiXVowb+paUQ3cx37g=",
+        "owner": "nix-community",
+        "repo": "neovim-nightly-overlay",
+        "rev": "48eff0abd9c8282ac0f0a4c88d96aa2b3489aa7f",
+>>>>>>> af5178c (Fixes for latest nix)
         "type": "github"
       },
       "original": {
@@ -191,11 +239,19 @@
     "neovim-src": {
       "flake": false,
       "locked": {
+<<<<<<< HEAD
         "lastModified": 1766877615,
         "narHash": "sha256-iojFwrzLMqEaOLkXVjIVLWFW5DU1Vhh40Xndx3fR/Xs=",
         "owner": "neovim",
         "repo": "neovim",
         "rev": "ab5a92bff67d654c543d89b4803a64b2e648253a",
+=======
+        "lastModified": 1761608714,
+        "narHash": "sha256-j98Z6O9mCdYMH+UxzkOaMyjYMExltw6fdhsFbQgPv/4=",
+        "owner": "neovim",
+        "repo": "neovim",
+        "rev": "59a44caac64c52e9e48c7d1da37d49fabf44db05",
+>>>>>>> af5178c (Fixes for latest nix)
         "type": "github"
       },
       "original": {
@@ -282,6 +338,26 @@
     "rust-analyzer-src_2": {
       "flake": false,
       "locked": {
+<<<<<<< HEAD
+=======
+        "lastModified": 1761606039,
+        "narHash": "sha256-rNsxpCKWzVNJ5FR71mpZFSEPxuvZfAQzcVpgfwgajQU=",
+        "owner": "rust-lang",
+        "repo": "rust-analyzer",
+        "rev": "7c810e9994eff5b2b7a78ab0a656948c1e8dbf18",
+        "type": "github"
+      },
+      "original": {
+        "owner": "rust-lang",
+        "ref": "nightly",
+        "repo": "rust-analyzer",
+        "type": "github"
+      }
+    },
+    "rust-analyzer-src_3": {
+      "flake": false,
+      "locked": {
+>>>>>>> af5178c (Fixes for latest nix)
         "lastModified": 1752428706,
         "narHash": "sha256-EJcdxw3aXfP8Ex1Nm3s0awyH9egQvB2Gu+QEnJn2Sfg=",
         "owner": "rust-lang",
